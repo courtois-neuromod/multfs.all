@@ -2,3 +2,8 @@
 	path = bids
 	url = git@github.com:courtois-neuromod/multfs.git
 	datalad-url = git@github.com:courtois-neuromod/multfs.git
+[submodule "surface"]
+	path = surface
+	url = git@github.com:courtois-neuromod/multfs.surface.git
+	datalad-id = 27d79944-e94c-45ee-8103-20db9a8a557a
+	datalad-url = git@github.com:courtois-neuromod/multfs.surface.git
