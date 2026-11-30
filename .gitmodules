@@ -12,3 +12,8 @@
 	url = git@github.com:courtois-neuromod/multfs.glm.git
 	datalad-id = ae716a2b-0972-4c10-ad9f-ecc80198a92e
 	datalad-url = git@github.com:courtois-neuromod/multfs.glm.git
+[submodule "glm-clean-delay"]
+	path = glm-clean-delay
+	url = git@github.com:courtois-neuromod/multfs.glm-clean-delay.git
+	datalad-id = 951f7c06-17e9-4f66-8629-b623e4133c4a
+	datalad-url = git@github.com:courtois-neuromod/multfs.glm-clean-delay.git
