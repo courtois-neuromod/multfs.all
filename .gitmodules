@@ -37,3 +37,8 @@
 	url = git@github.com:courtois-neuromod/multfs.tsnr.git
 	datalad-id = d5ae8da2-20f9-48c0-9062-ee0b3a0194bb
 	datalad-url = git@github.com:courtois-neuromod/multfs.tsnr.git
+[submodule "mriqc"]
+	path = mriqc
+	url = git@github.com:courtois-neuromod/multfs.mriqc.git
+	datalad-id = 59933f80-0f9b-4332-a77d-5b2c6e320068
+	datalad-url = git@github.com:courtois-neuromod/multfs.mriqc.git
