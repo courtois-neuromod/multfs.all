@@ -32,3 +32,8 @@
 	url = git@github.com:courtois-neuromod/multfs.fmriprep.git
 	datalad-id = 304ac9d7-afb0-4495-8372-86ed052bb6f2
 	datalad-url = git@github.com:courtois-neuromod/multfs.fmriprep.git
+[submodule "tsnr"]
+	path = tsnr
+	url = git@github.com:courtois-neuromod/multfs.tsnr.git
+	datalad-id = d5ae8da2-20f9-48c0-9062-ee0b3a0194bb
+	datalad-url = git@github.com:courtois-neuromod/multfs.tsnr.git
