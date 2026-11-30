@@ -17,3 +17,8 @@
 	url = git@github.com:courtois-neuromod/multfs.glm-clean-delay.git
 	datalad-id = 951f7c06-17e9-4f66-8629-b623e4133c4a
 	datalad-url = git@github.com:courtois-neuromod/multfs.glm-clean-delay.git
+[submodule "eyetrackprep"]
+	path = eyetrackprep
+	url = git@github.com:courtois-neuromod/multfs.eyetrackprep.git
+	datalad-id = c1eb69be-0184-4485-a2b1-be682ff887dd
+	datalad-url = git@github.com:courtois-neuromod/multfs.eyetrackprep.git
