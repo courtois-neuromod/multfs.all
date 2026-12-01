@@ -1,0 +1,42 @@
+{
+  "upload_type": "dataset",
+  "title": "cneuromod-things",
+  "creators": [
+    {
+      "name": "Lei, Xiaoxuan",
+      "orcid": "",
+      "affiliation": ""
+    },
+    {
+      "name": "Pinsard, Basile",
+      "orcid": "0000-0002-4391-3075",
+      "affiliation": "Centre de recherche de l’Institut universitaire de gériatrie de Montréal, Montréal, Canada"
+    },
+    {
+      "name": "Boyle, Julie A.",
+      "orcid": "0000-0001-5927-221X",
+      "affiliation": "Centre de recherche de l’Institut universitaire de gériatrie de Montréal, Montréal, Canada"
+    },
+    {
+      "name": "Bellec, Lune",
+      "orcid": "0000-0002-9111-0699",
+      "affiliation": "Centre de recherche de l’Institut universitaire de gériatrie de Montréal, Montréal, Canada; Département de psychologie, Université de Montréal, Montréal, Canada"
+    },
+    {
+      "name": "Bashivan, Pouya",
+      "orcid": "",
+      "affiliation": ""
+    }
+  ],
+  "description": "CNeuromod-multfs, a densely-sampled fMRI dataset for working memory",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "keywords": ["multfs", "TaskScapes", "CNeuroMod", "NeuroMod", "Courtois-NeuroMod", "Datalad", "MRI"],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/...",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
