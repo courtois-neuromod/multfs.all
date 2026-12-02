@@ -4,8 +4,13 @@
   "creators": [
     {
       "name": "Lei, Xiaoxuan",
-      "orcid": "",
-      "affiliation": ""
+      "orcid": "0000-0002-0003-509X",
+      "affiliation": "Department of Physiology, McGill University, Montréal, Canada; Mila – Quebec AI Institute, Montréal, Canada"
+    },
+    {
+      "name": "Ito, Takuya",
+      "orcid": "0000-0002-2060-4608",
+      "affiliation": "IBM Research, Yorktown Heights, USA"
     },
     {
       "name": "Pinsard, Basile",
@@ -24,8 +29,8 @@
     },
     {
       "name": "Bashivan, Pouya",
-      "orcid": "",
-      "affiliation": ""
+      "orcid": "0000-0002-0296-6381",
+      "affiliation": "Department of Physiology, McGill University, Montréal, Canada; Mila – Quebec AI Institute, Montréal, Canada; Department of Computer Science, McGill University, Montréal, Canada"
     }
   ],
   "description": "CNeuromod-multfs, a densely-sampled fMRI dataset for working memory",
